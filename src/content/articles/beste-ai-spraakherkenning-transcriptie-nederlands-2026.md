@@ -1,8 +1,8 @@
 ---
 presentation: guide
-title: 'Nederlandse audio transcriberen: op je Windows-pc of bij een aanbieder?'
+title: 'Nederlandse transcriptie en spraakherkenning: lokaal op Windows of online'
 slug: beste-ai-spraakherkenning-transcriptie-nederlands-2026
-description: 'Zet een Nederlands interview om in tekst met een lokaal model op Windows. Lees wanneer je beter een online dienst kiest en hoe je de uitkomst controleert.'
+description: 'Transcribeer een interview of andere audio met Whisper via Buzz, of bekijk Otter, Sonix, Trint, Amberscript, Fireflies en Descript. Kies lokaal of online.'
 category: productiviteit
 date: '2026-06-04'
 updatedDate: '2026-11-20'
